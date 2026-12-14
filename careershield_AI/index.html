@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CareerShield AI | Career Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <div>
+        <h2>CareerShield <span>AI</span></h2>
+        <p>Build your future with intelligence.</p>
+      </div>
+      <div class="streak-badge" title="Current learning streak">
+        🔥 <span id="streakCount">1</span> Day Streak
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <div class="welcome-header">
+        <div>
+          <h1>Welcome to CareerShield AI</h1>
+          <p>Your personal AI-powered career development platform.</p>
+        </div>
+        <button id="resetButton" class="btn-secondary" title="Reset progress">Reset Demo</button>
+      </div>
+    </section>
+
+    <section class="dashboard" aria-label="Career Statistics">
+      <article class="card">
+        <div class="card-top">
+          <h3>Career Readiness</h3>
+          <span class="badge">Live</span>
+        </div>
+        <p class="number" id="readiness">25%</p>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressBar" style="width: 25%;"></div>
+        </div>
+        <p class="card-sub">Complete goals to boost your score.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <h3>Skills Learning</h3>
+        </div>
+        <p class="number" id="skills">3</p>
+        <p class="card-sub">Full-Stack, Git, & System Design.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <h3>Projects</h3>
+        </div>
+        <p class="number" id="projects">1</p>
+        <p class="card-sub">Active portfolio build in progress.</p>
+      </article>
+    </section>
+
+    <section class="learning">
+      <div class="learning-header">
+        <h2>Today's Learning Goals</h2>
+        <span id="taskCounter" class="task-counter">0 / 4 Completed</span>
+      </div>
+
+      <ul class="task-list" id="taskList">
+        <li>
+          <label class="task-item">
+            <input type="checkbox" class="task-checkbox">
+            <span>Understand full-stack architecture</span>
+          </label>
+        </li>
+        <li>
+          <label class="task-item">
+            <input type="checkbox" class="task-checkbox">
+            <span>Install development tools</span>
+          </label>
+        </li>
+        <li>
+          <label class="task-item">
+            <input type="checkbox" class="task-checkbox">
+            <span>Create your first project</span>
+          </label>
+        </li>
+        <li>
+          <label class="task-item">
+            <input type="checkbox" class="task-checkbox">
+            <span>Understand Git and GitHub</span>
+          </label>
+        </li>
+      </ul>
+
+      <form id="addTaskForm" class="add-task-form">
+        <input type="text" id="newTaskInput" placeholder="Add a custom learning goal..." required>
+        <button type="submit" class="btn-outline">+ Add</button>
+      </form>
+
+      <div class="action-row">
+        <button id="completeButton" class="btn-primary">Complete Day 1</button>
+        <p id="message" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>CareerShield AI &bull; Learn. Build. Grow.</p>
+  </footer>
+</body>
+</html>
